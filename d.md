@@ -310,12 +310,3 @@ Recently he has been designing a new Proof-of-Work system called "Cuckoo Cycle",
 </div>
 </div>
 </div>
-<div class="jumbotron transparent transparent-90">
-<div class="container section text-white" id="newsletter">
-<h1>Stay up to date</h1>
-<h2>Don't miss out. Spaceship launches soon!</h2>
-<div class="row">
-<div class="col-md-12">
-<div class="newsletter-wrap">
-<div class="newsletter">
-<div id="mc_embed_signup">
