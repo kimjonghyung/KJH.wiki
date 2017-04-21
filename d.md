@@ -295,18 +295,3 @@ Recently he has been designing a new Proof-of-Work system called "Cuckoo Cycle",
 <h4 class="card-title">You?</h4>
 <h5 class="card-text text-uppercase">Open Position</h5>
 <hr>
-<div class="social">
-<a target="_blank" href="/cdn-cgi/l/email-protection#630a0d050c2302061706110d0a171a4d000c0e">
-<span class="fa-stack fa-lg">
-<i class="fa fa-circle fa-stack-2x"></i>
-<i class="fa fa-envelope-o fa-stack-1x fa-inverse"></i>
-</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
