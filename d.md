@@ -319,17 +319,3 @@ Recently he has been designing a new Proof-of-Work system called "Cuckoo Cycle",
 <div class="newsletter-wrap">
 <div class="newsletter">
 <div id="mc_embed_signup">
-<form action="https://aeternity.us15.list-manage.com/subscribe/post?u=83a504836fa768f10619d053c&amp;id=c2d8c3ba71" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-<div id="mc_embed_signup_scroll">
-<input type="email" value="" name="EMAIL" class="email" id="mce-EMAIL" placeholder="Your email address..." required>
- <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_83a504836fa768f10619d053c_c2d8c3ba71" tabindex="-1" value=""></div>
-<div class="clear btn btn-primary"><input type="submit" value="SUBSCRIBE NOW!" name="subscribe" id="mc-embedded-subscribe"></div>
-</div>
-</form>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
