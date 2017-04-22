@@ -147,8 +147,3 @@ Create and own your identity on the æternity network - then use it everywhere o
 <div class="col-lg-4">
 <div class="lg-vertical-center">
 <img src="http://www.aeternity.com/user/themes/aeon/img/aeternity_logo_footer.png" class="img-fluid">
-</div>
-</div>
-<div class="col-lg-8 mt-4">
-<div class="row">
-<div class="col-sm-6 col-md-4 mt-3">
