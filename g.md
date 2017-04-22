@@ -12,7 +12,7 @@
 <tbody>
 <tr>
 <td class="align-top">
-<img src="http://www.aeternity.com/user/pages/02.technology/_technology/1.png" alt="1">
+<img class="card-img-top img-fluid" src="http://www.aeternity.com/user/pages/02.technology/_technology/1.png" alt="">
 </td>
 <td class="align-middle">
 <strong class="d-block">INDUSTRIAL GRADE CODE BASE</strong>
